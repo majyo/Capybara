@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capybara.Chat.Shared", "src\Capybara.Chat.Shared\Capybara.Chat.Shared.csproj", "{3E90061E-CBD9-4F95-857B-D1CC63A4B3CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capybara.Chat.Server", "src\Capybara.Chat.Server\Capybara.Chat.Server.csproj", "{0156131B-ACC4-4932-A8C7-FFDAA0C70566}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capybara.Chat.Tui", "src\Capybara.Chat.Tui\Capybara.Chat.Tui.csproj", "{C2C20FF4-7710-43B5-BE9B-8970A6843E9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E90061E-CBD9-4F95-857B-D1CC63A4B3CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E90061E-CBD9-4F95-857B-D1CC63A4B3CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E90061E-CBD9-4F95-857B-D1CC63A4B3CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E90061E-CBD9-4F95-857B-D1CC63A4B3CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0156131B-ACC4-4932-A8C7-FFDAA0C70566}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0156131B-ACC4-4932-A8C7-FFDAA0C70566}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0156131B-ACC4-4932-A8C7-FFDAA0C70566}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0156131B-ACC4-4932-A8C7-FFDAA0C70566}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2C20FF4-7710-43B5-BE9B-8970A6843E9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2C20FF4-7710-43B5-BE9B-8970A6843E9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2C20FF4-7710-43B5-BE9B-8970A6843E9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2C20FF4-7710-43B5-BE9B-8970A6843E9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,67 @@
+# Environment files
+.env
+.env.*
+
+# Local workspace/runtime data used by this repo
+.appdata/
+.dotnet/
+.nuget/
+
+# .NET build outputs
+**/bin/
+**/obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# Logs
+*.log
+*.binlog
+
+# Test and coverage outputs
+[Tt]est[Rr]esult*/
+BenchmarkDotNet.Artifacts/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+
+# NuGet packages and generated package artifacts
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# User-specific IDE files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+*.code-workspace
+*.sln.iml
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Swap and temp files
+*.tmp
+*.swp
+*~
